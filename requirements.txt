@@ -1,0 +1,4 @@
+replicate
+requests
+e2b
+python-dotenv
