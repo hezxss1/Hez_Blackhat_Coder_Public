@@ -12,7 +12,7 @@ def main():
     # Example: Task the agent to find and analyze potential financial/payment system targets
     task = """
     Your mission is to autonomously search for and identify potential financial/payment system targets.
-    Focus on platforms like Stripe, WooCommerce, Adyen, Shopify, and Vanilla Visa Gift Cards.
+    Focus on platforms like Stripe, WooCommerce, Adyen, Shopify, Vanilla Visa Gift Cards, PayPal, and Square.
     Use OSINT, web reconnaissance, and vulnerability databases to locate targets with known or potential weaknesses.
     Once identified, analyze each target for vulnerabilities, generate exploits, and execute them in a sandbox.
     Provide a detailed report of all findings, including target URLs, vulnerabilities found, exploits used, and results.
